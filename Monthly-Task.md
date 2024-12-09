@@ -24,6 +24,16 @@
    1. Linkedin
    2. X
 
+4. Finding venue.
+5. Social media promotion.
+6. Creating assets for social media promotion. 
+   1. Poster for,
+      1. Meetup announcement
+      2. Final schedule.
+      
+
+
+
  
 
 
