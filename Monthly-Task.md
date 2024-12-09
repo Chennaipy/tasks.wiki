@@ -15,6 +15,9 @@
 `We have scheduled the <month> meetup on the <day>th of this month. If you are interested in giving a talk you can reply to this thread with a title and description for the talk or you can also comment the same in the event page [1].`
 
 `Regards`
+`<Name>`
+
+`[1]. <meetup uri> `
 
 3. Announce the event in Social media.
    1. Linkedin
@@ -23,6 +26,4 @@
  
 
 
-`<Name>`
 
-`[1]. <meetup uri> `
